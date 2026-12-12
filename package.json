@@ -40,7 +40,7 @@
     "@types/node": "24.12.0",
     "@types/sax": "1.2.7",
     "@types/source-map-support": "0.5.10",
-    "axios": "1.13.6",
+    "axios": "1.20.0",
     "cheerio": "1.2.0",
     "commitizen": "4.3.1",
     "concurrently": "9.2.1",
@@ -58,7 +58,7 @@
     "source-map-support": "0.5.21",
     "typescript": "6.0.2",
     "vite-node": "6.0.0",
-    "vitest": "4.1.1",
+    "vitest": "4.1.11",
     "wsdl-tsclient": "johngeorgewright/wsdl-tsclient#enum"
   },
   "lint-staged": {
